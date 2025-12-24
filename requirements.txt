@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+pydantic
+alembic
+passlib[bcrypt]
+python-jose
+asyncpg
+openpyxl
+pandas
